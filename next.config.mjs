@@ -14,6 +14,11 @@ const nextConfig = {
     unoptimized: true,
   },
   trailingSlash: true,
+  experimental: {
+    // Limit workers for shared-hosting environments (CloudLinux process limits)
+    workerThreads: false,
+    cpus: 1,
+  },
 };
 
 export default nextConfig;
