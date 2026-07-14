@@ -1,0 +1,21 @@
+{
+  "name": "FlyFrequentFlyer.com",
+  "short_name": "FlyFrequentFlyer",
+  "description": "Your one-stop travel hacking guide for cheap flights, credit card rewards, and maximizing miles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0EA5E9",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

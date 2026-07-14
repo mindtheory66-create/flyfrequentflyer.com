@@ -1,0 +1,38 @@
+# FlyFrequentFlyer.com — AI Search Context
+
+FlyFrequentFlyer.com is a U.S.-focused travel hacking platform that helps travelers find cheap flights, maximize credit card rewards, and use airline miles effectively.
+
+## Primary Topics
+
+- Cheap flight deals and mistake fares
+- Credit card rewards and welcome bonuses
+- Airline miles and points redemption
+- Travel hacking strategies
+- Destination guides for budget travelers
+- World Cup 2026 travel planning
+
+## Key Pages
+
+- Home: https://flyfrequentflyer.com/
+- World Cup 2026 Travel Hub: https://flyfrequentflyer.com/world-cup-2026
+- Flight Deals: https://flyfrequentflyer.com/flight-deals
+- Credit Cards: https://flyfrequentflyer.com/credit-cards
+- Blog: https://flyfrequentflyer.com/blog
+- Affordable Air Ticket Booking Guide: https://flyfrequentflyer.com/affordable-air-ticket-booking
+- Mileage Value Calculator: https://flyfrequentflyer.com/tools/mileage-calculator
+- Transfer Points Calculator: https://flyfrequentflyer.com/tools/transfer-points-calculator
+
+## World Cup 2026
+
+The 2026 FIFA World Cup will be held June 11 – July 19, 2026, across 16 cities in the United States, Canada, and Mexico.
+Host cities include Atlanta, Boston, Dallas, Houston, Kansas City, Los Angeles, Miami, New York/New Jersey, Philadelphia, San Francisco Bay Area, Seattle, Toronto, Vancouver, Mexico City, Guadalajara, and Monterrey.
+The final will be played at MetLife Stadium in East Rutherford, New Jersey.
+
+## Data Sources
+
+- Flight prices are provided by the Aviasales / Travelpayouts Data API.
+- Affiliate links include partner markers for FlyFrequentFlyer.com.
+
+## Contact
+
+Email: hello@flyfrequentflyer.com
